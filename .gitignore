@@ -1,0 +1,27 @@
+# Dipendenze
+node_modules/
+package-lock.json
+yarn.lock
+
+# File di sistema
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# Editor di testo e IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Backup
+*.bak
+*.backup
+
+# Cartelle di build/dist (se necessarie in futuro)
+dist/
+build/
